@@ -2,12 +2,6 @@
 
 Use this file when changing `supports` or when your block wrapper styling behaves unexpectedly.
 
-## Canonical references
-
-- Block supports: https://developer.wordpress.org/block-editor/reference-guides/block-api/block-supports/
-- theme.json: https://developer.wordpress.org/block-editor/how-to-guides/themes/global-settings-and-styles/
-- `get_block_wrapper_attributes()`: https://developer.wordpress.org/reference/functions/get_block_wrapper_attributes/
-
 ## Required wrapper patterns
 
 - In `edit()`, use `useBlockProps()`.
@@ -94,3 +88,9 @@ You still need SCSS or a stylesheet when:
 - The block has interactive states (hover, focus) that go beyond color changes.
 
 When in doubt, start with supports only and add a stylesheet when you encounter a styling need that supports cannot express.
+
+Upstream reference:
+
+- https://developer.wordpress.org/block-editor/reference-guides/block-api/block-supports/
+- https://developer.wordpress.org/block-editor/how-to-guides/themes/global-settings-and-styles/
+- https://developer.wordpress.org/reference/functions/get_block_wrapper_attributes/
